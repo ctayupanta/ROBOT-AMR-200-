@@ -23,8 +23,6 @@ TAYULABS AMR 200 es una plataforma de robótica móvil autónoma orientada al tr
 
 El diseño incorpora un chasis de acero inoxidable AISI 304, una superficie de carga con patrón antideslizante y una tira LED RGB perimetral para señalización visual. La plataforma se ha concebido para una carga útil objetivo de **200 kg** y permite operar en dos configuraciones mecánicas: con torre e interfaz táctil o sin torre.
 
-> **Estado del proyecto:** diseño y desarrollo. Las prestaciones de carga, navegación autónoma, autonomía y seguridad operativa requieren validación experimental. Las imágenes corresponden a representaciones CAD, no a fotografías de un equipo comercial certificado.
-
 ## Configuraciones
 
 | AMR 200 Base | AMR 200 Pro |
@@ -93,8 +91,6 @@ flowchart TD
     A --> D
 ```
 
-*Diagrama funcional de alto nivel; no representa un esquema de cableado ni una integración ya verificada.*
-
 ## Señalización LED RGB
 
 La iluminación perimetral permite incorporar indicaciones visuales del estado del robot. Se propone la siguiente lógica de colores, configurable durante el desarrollo:
@@ -132,8 +128,6 @@ La aptitud para cada entorno depende de la evaluación de riesgos, condiciones d
 | :---: | :---: |
 | <img src="images/amr-200-pro-concept.png" alt="Render conceptual inicial con torre" width="420"> | <img src="images/amr-200-base-concept.png" alt="Render conceptual inicial sin torre" width="420"> |
 
-*Los renders iniciales son anteriores a la incorporación de la tira LED perimetral.*
-
 ## Estado y próximos pasos
 
 - Diseño CAD de la plataforma y configuraciones con y sin torre.
@@ -141,10 +135,6 @@ La aptitud para cada entorno depende de la evaluación de riesgos, condiciones d
 - Configuración y validación de ROS 2, SLAM y Nav2.
 - Ensayos de capacidad de carga, estabilidad, frenado y autonomía.
 - Evaluación de riesgos y validación de los sistemas de seguridad para uso industrial.
-
-## Alcance del repositorio
-
-Este repositorio presenta el proyecto, sus características y documentación visual. No incluye código fuente del robot, firmware, archivos CAD editables, lista de componentes ni instrucciones de fabricación. Tampoco constituye un paquete ROS 2 ejecutable.
 
 ## TAYULABS
 
